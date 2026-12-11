@@ -1,0 +1,12 @@
+{
+  "name": "audit-without-tears",
+  "version": "0.1.0",
+  "description": "Audit Without Tears: Stop rebuilding the same evidence binder.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/audittrail"
+  ]
+}

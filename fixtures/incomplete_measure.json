@@ -1,0 +1,16 @@
+{
+  "tenant_id": "hosp-qi-01",
+  "subject_id": "qi-q4-2026-partial",
+  "policy_version": "measure-doc-v1",
+  "feed_current": false,
+  "scope_complete": false,
+  "seed": 42,
+  "encounters": [
+    {
+      "id": "ENC-9",
+      "criterion": "telehealth_bp_followup",
+      "evidence_present": false,
+      "source_ref": null
+    }
+  ]
+}

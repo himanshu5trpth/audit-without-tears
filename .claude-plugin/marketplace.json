@@ -1,0 +1,14 @@
+{
+  "name": "audit-without-tears-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "audit-without-tears",
+      "source": "./",
+      "description": "Audit Without Tears: Stop rebuilding the same evidence binder.",
+      "version": "0.1.0"
+    }
+  ]
+}

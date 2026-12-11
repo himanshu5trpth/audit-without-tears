@@ -1,0 +1,28 @@
+{
+  "tenant_id": "hosp-qi-01",
+  "subject_id": "qi-q4-2026",
+  "policy_version": "measure-doc-v2",
+  "feed_current": true,
+  "scope_complete": true,
+  "seed": 42,
+  "encounters": [
+    {
+      "id": "ENC-1",
+      "criterion": "discharge_med_list_documented",
+      "evidence_present": true,
+      "source_ref": "Doc/d1@v1"
+    },
+    {
+      "id": "ENC-2",
+      "criterion": "discharge_med_list_documented",
+      "evidence_present": false,
+      "source_ref": null
+    },
+    {
+      "id": "ENC-3",
+      "criterion": "discharge_med_list_documented",
+      "evidence_present": true,
+      "source_ref": "Doc/d3@v2"
+    }
+  ]
+}
